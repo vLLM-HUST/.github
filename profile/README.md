@@ -1,11 +1,13 @@
 # vLLM-HUST
 
-[vLLM-HUST](https://vllm-hust.sage.org.ai/) 由[华中科技大学张书豪课题组](https://me.sage.org.ai/team.html#research-group)与开源贡献者共同维护。课题组依托集群与网格计算湖北省重点实验室（CGCL），研究大模型推理中的请求调度、显存管理和国产算力适配。
+[vLLM-HUST](https://vllm-hust.sage.org.ai/) 由[华中科技大学张书豪课题组](https://me.sage.org.ai/team.html#research-group)与开源贡献者共同维护。课题组依托集群与网格计算湖北省重点实验室（CGCL），研究大模型推理系统中的请求调度、显存管理和国产算力适配。
 
-The [Shuhao Zhang Research Group](https://me.sage.org.ai/team.html#research-group) at Huazhong University of Science and Technology (HUST, CGCL) maintains vLLM-HUST with open-source contributors. We adapt upstream vLLM for Ascend and develop runtime plugins, benchmarks and developer tools.
+The [Shuhao Zhang Research Group](https://me.sage.org.ai/team.html#research-group) at Huazhong University of Science and Technology (HUST, CGCL) in Wuhan, China maintains vLLM-HUST with open-source contributors. We adapt upstream vLLM for Ascend and develop runtime plugins, benchmarks and developer tools.
 
 - [BidKV](https://github.com/vLLM-HUST/vllm-ascend-hust-bidkv) · [SC 2026](https://sc26.conference-program.com/presentation/?id=pap1108&sess=sess210) — 当 KV 缓存不足时，调度器权衡暂停各个请求能释放多少缓存、恢复执行要付出多少代价。
 - [LatchMoE](https://me.sage.org.ai/team.html#latchmoe) · MoE inference — 显存放不下全部专家权重时，按推理请求的实际需要调入和换出专家。
+
+[课题组大模型推理系统专题](https://me.sage.org.ai/llm-inference/) · [LLM inference systems at HUST](https://me.sage.org.ai/llm-inference/en/)
 
 | 快速入口 | 仓库 |
 | --- | --- |
