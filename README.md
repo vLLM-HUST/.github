@@ -1,5 +1,9 @@
 # vLLM-HUST Organization Profile
 
+[vLLM-HUST](https://vllm-hust.sage.org.ai/) is maintained by the [Shuhao Zhang Research Group](https://me.sage.org.ai/team.html#research-group) at Huazhong University of Science and Technology (HUST, CGCL) and open-source contributors.
+
+[华中科技大学张书豪课题组](https://lab.sage.org.ai/#hust)与社区共同维护 vLLM-HUST，开展昇腾适配、插件开发和性能评测。课题组的推理系统研究包括 [BidKV](https://me.sage.org.ai/team.html#bidkv)（SC 2026，KV 缓存调度）和 [LatchMoE](https://me.sage.org.ai/team.html#latchmoe)（MoE 专家权重卸载）。
+
 This repository powers the public GitHub organization profile for `vLLM-HUST`.
 
 The content shown on the organization homepage lives in [profile/README.md](profile/README.md).
